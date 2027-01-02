@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://trymiratai.com/sitemap.xml

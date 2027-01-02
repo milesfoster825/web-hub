@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://justgetglowai.com/sitemap.xml
